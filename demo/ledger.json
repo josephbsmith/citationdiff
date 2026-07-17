@@ -1,0 +1,11 @@
+{
+  "schema": "citationdiff/v1",
+  "claims": {
+    "C001": {
+      "text_sha256": "9fd7dca33e4651035ab23ce9a0182d838e44ee28566f64761ecd783a6d90c256",
+      "verified_utc": "2026-07-17T02:51:15.442345+00:00",
+      "source": "annual-report",
+      "locator": "p. 14"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+name: citation verification
+on: [push, pull_request]
+jobs:
+  citationdiff:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 citationdiff.py check manuscript.md ledger.json
+
